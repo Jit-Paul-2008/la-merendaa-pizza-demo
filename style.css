@@ -47,11 +47,6 @@
 /*------------------------------------------------
 	* Import Css
 --------------------------------------------------*/
-@import "libraries/lib.css";
-@import "libraries/stroke-gap-icon/stroke-gap-icon.css";
-@import "css/plugins.css";
-@import "css/navigation-menu.css";
-@import "css/shortcode.css";
 /* * Body */
 
 body {
